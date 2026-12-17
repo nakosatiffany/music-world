@@ -1,0 +1,82 @@
+
+/* MUSIC WORLD - GIRLY LUXURY THEME */
+
+body {
+    background-color: #fff0f5;
+    color: #593747;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Main heading */
+h1 {
+    background: linear-gradient(to right, #d98ba8, #f4c6d7, #d98ba8);
+    color: white;
+    padding: 35px;
+    font-size: 45px;
+    letter-spacing: 4px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #d9a5b8;
+}
+
+/* Subheadings */
+h2 {
+    color: #b76e8a;
+    margin-top: 35px;
+    letter-spacing: 2px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Lists */
+ul {
+    display: inline-block;
+    text-align: left;
+    background-color: #ffffff;
+    padding: 25px 45px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #e8b9cb;
+}
+
+li {
+    padding: 8px;
+    font-size: 17px;
+}
+
+/* Lines */
+hr {
+    border: none;
+    height: 2px;
+    background-color: #d9a0b5;
+    margin: 35px 0;
+}
+
+/* Special ending */
+body > h2:last-of-type {
+    background-color: #f3d1de;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* LUXURY MUSIC PICTURES */
+
+img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border: 4px solid #d4af72;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px #d9a5b8;
+    margin: 15px;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
